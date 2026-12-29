@@ -119,11 +119,15 @@
       'Images/Interior Painting/Interior (15).jpeg',
       'Images/Interior Painting/Interior (15).jpg',
       'Images/Interior Painting/Interior (17).jpg',
-      'Images/Interior Painting/Interior (18).jpg'
+      'Images/Interior Painting/Interior (18).jpg',
+      'Images/Interior Painting/Interior (19).jpeg',
+      'Images/Interior Painting/Interior (20).jpeg',
+      'Images/Interior Painting/Interior (21).jpeg',
+      'Images/Interior Painting/Interior (22).jpeg',
+      'Images/Interior Painting/Interior (23).jpeg'
     ],
     'exterior-painting.html': [
       'Images/Exterior Painting/Exterior Painting (1).jpeg',
-      'Images/Exterior Painting/Exterior Painting (1).jpg',
       'Images/Exterior Painting/Exterior Painting (1).png',
       'Images/Exterior Painting/Exterior Painting (2).jpeg',
       'Images/Exterior Painting/Exterior Painting (2).jpg',
@@ -158,16 +162,17 @@
       'Images/Exterior Painting/Exterior Painting (28).jpg',
       'Images/Exterior Painting/Exterior Painting (29).jpg',
       'Images/Exterior Painting/Exterior Painting (30).jpg',
-      'Images/Exterior Painting/Exterior Painting (31).jpg'
+      'Images/Exterior Painting/Exterior Painting (31).jpg',
+      'Images/Exterior Painting/Exterior Painting (32).jpeg',
+      'Images/Exterior Painting/Messenger_creation_6134661F-D026-431C-B676-072F1374A688.jpeg',
+      'Images/Exterior Painting/Messenger_creation_955F8289-6706-4A81-A201-ED573AAA5ADC.jpeg'
     ],
     'prep-repairs.html': [
       'Images/Prep & Repair/Prep & Repair (1).jpeg',
       'Images/Prep & Repair/Prep & Repair (1).jpg',
-      'Images/Prep & Repair/Prep & Repair (1).png',
       'Images/Prep & Repair/Prep & Repair (2).jpeg',
-      'Images/Prep & Repair/Prep & Repair (2).png',
       'Images/Prep & Repair/Prep & Repair (3).png',
-      'Images/Prep & Repair/Prep & Repair (4).png',
+,
       'Images/Prep & Repair/Prep & Repair (5).png'
     ],
     'commercial-painting.html': [
@@ -175,7 +180,8 @@
     ],
     'decorative-finishes.html': [
       'Images/Decorative Finishes/Decorative Finishes (1).jpeg',
-      'Images/Decorative Finishes/Decorative Finishes (2).jpeg'
+      'Images/Decorative Finishes/Decorative Finishes (2).jpeg',
+      'Images/Decorative Finishes/Decorative Finishes (3).jpeg'
     ],
     'rental-refreshes.html': [
       'Images/Rental Refreshes/Rental Refreshes (1).jpg',
